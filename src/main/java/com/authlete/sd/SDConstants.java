@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2023-2025 Authlete, Inc.
+ * Copyright (C) 2023-2026 Authlete, Inc.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -72,5 +72,5 @@ final class SDConstants
      */
     public static final Set<String> RETAINED_CLAIMS =
             Collections.unmodifiableSet(
-                    setOf("iss", "iat", "nbf", "exp", "cnf", "vct", "status"));
+                    setOf("iss", "iat", "nbf", "exp", "cnf", "vct", "vct#integrity", "aka_vcts", "status"));
 }
