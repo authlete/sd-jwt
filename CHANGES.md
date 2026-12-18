@@ -1,6 +1,9 @@
 CHANGES
 =======
 
+1.12 (2026-12-19)
+-----------------
+
 - `SDConstants` class
   - Added `vct#integrity` and `aka_vcts` to the default set of retained
     claims (that are not made selectively disclosable).
